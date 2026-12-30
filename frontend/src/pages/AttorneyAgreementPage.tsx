@@ -31,7 +31,7 @@ export default function AttorneyAgreementPage() {
           <div className="bg-white border border-[rgba(25,25,24,0.12)] rounded-[10px] p-6">
             <h2 className="font-mono text-xs uppercase tracking-wide text-[rgba(25,25,24,0.55)] mb-3">1. Nature of the Service</h2>
             <p>
-              Attorney Matchmaker is operated by a licensed New York attorney ("Operator").
+              Attorney Matchmaker is operated by Peter Zhang ("Operator") and is not a law firm.
               This platform connects prospective clients with licensed attorneys based on
               objective criteria including practice area, geographic jurisdiction, and
               case type. The platform does not provide legal advice and does not form
@@ -40,14 +40,14 @@ export default function AttorneyAgreementPage() {
           </div>
 
           <div className="bg-white border border-[rgba(25,25,24,0.12)] rounded-[10px] p-6">
-            <h2 className="font-mono text-xs uppercase tracking-wide text-[rgba(25,25,24,0.55)] mb-3">2. Referral Fee Structure — NY Rule 1.5(g)</h2>
+            <h2 className="font-mono text-xs uppercase tracking-wide text-[rgba(25,25,24,0.55)] mb-3">2. Lead Fees</h2>
             <p className="mb-3">
               By registering on this platform, you ("Participating Attorney") acknowledge and agree that:
             </p>
             <ul className="space-y-2 list-disc list-inside">
               <li>
-                Lead reveal fees paid to Attorney Matchmaker constitute referral fees
-                between attorneys, governed by New York Rule of Professional Conduct 1.5(g).
+                Lead reveal fees are paid to Attorney Matchmaker, which is not a law firm.
+                They are not a division of fees between attorneys.
               </li>
               <li>
                 The total fee charged to any client will not be increased as a result
