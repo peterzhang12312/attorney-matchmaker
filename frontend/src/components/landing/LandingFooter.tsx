@@ -24,7 +24,7 @@ export default function LandingFooter() {
         </div>
       </div>
       <p className="text-xs font-mono text-[rgba(25,25,24,0.25)] text-center mt-4">
-        Attorney Matchmaker is operated by a licensed New York attorney.
+        Attorney Matchmaker is operated by Peter Zhang and is not a law firm.
       </p>
     </footer>
   );
